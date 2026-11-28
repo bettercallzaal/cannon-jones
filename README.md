@@ -1,6 +1,6 @@
 # cannon-jones
 
-This is the website for Cannon Jones. It is a plain web page: two files, `index.html` (the words) and `style.css` (the look). There is nothing to install and nothing to build. GitHub Pages turns these files into a live site for free.
+This is the website for Cannon Jones. It is plain web pages: `index.html` (the main page), `mystery-box.html` (the Cannon Mystery Box page) and `style.css` (the look). There is nothing to install and nothing to build. GitHub Pages turns these files into a live site for free.
 
 Live site: https://bettercallzaal.github.io/cannon-jones/
 
