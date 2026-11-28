@@ -1,0 +1,46 @@
+/* Simple, readable starter style. Edit freely. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0a1628;
+  color: #f2f2f2;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 64px 16px;
+}
+
+.name {
+  margin: 0 0 16px;
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+.bio {
+  margin: 0 0 24px;
+  font-size: 1.125rem;
+  color: #d0d6e0;
+}
+
+.links a {
+  color: #f5a623;
+  font-weight: 600;
+}
+
+.links a:hover,
+.links a:focus {
+  text-decoration: none;
+}
+
+.status {
+  margin-top: 48px;
+  font-size: 0.875rem;
+  color: #8a96a8;
+}
